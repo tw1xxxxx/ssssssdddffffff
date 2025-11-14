@@ -1,0 +1,54 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+**/node_modules
+/.pnp
+.pnp.js
+
+# testing
+/coverage
+
+# production
+/build
+/Backend/ClientApp/build
+/Backend/wwwroot/build
+/Backend/publish
+
+# .NET
+/Backend/bin/
+/Backend/obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# misc
+.DS_Store
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE
+.vs/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.log
+*.cache
+*.zip
+*.tar.gz
+restaurant-deploy.*
+
+# OS
+Thumbs.db
+.DS_Store
